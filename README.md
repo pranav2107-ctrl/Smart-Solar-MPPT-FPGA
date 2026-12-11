@@ -2,8 +2,6 @@
 
 A Maximum Power Point Tracking (MPPT) controller for a solar panel, written in Verilog and implemented on an Intel/Altera DE2-115 (Cyclone IV E) board. The FPGA runs a Perturb & Observe (P&O) algorithm, drives a PWM output that controls a DC-DC converter, and shows the live readings on the board's 16x2 LCD. An ESP32 measures the panel voltage and current and feeds them to the FPGA.
 
-> Course project: Digital Systems Design (BECE102L), School of Electronics Engineering, Vellore Institute of Technology, Fall Semester 2025-2026. Done as a group project; this is my individual upload of the work.
-
 **Author:** Bapanapalle Pranav
 
 ---
